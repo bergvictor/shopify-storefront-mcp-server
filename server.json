@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bergvictor/shopify-storefront-mcp-server",
+  "title": "Shopify Storefront MCP Server",
+  "description": "Inspect public Shopify storefront products, prices, discounts, stock, collections, and stats.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/bergvictor/shopify-storefront-mcp-server",
+    "source": "github",
+    "id": "1501141070"
+  },
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/bergvictor/shopify-storefront-mcp-server:0.1.0",
+      "runtimeHint": "docker",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

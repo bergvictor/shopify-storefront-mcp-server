@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "shopify-storefront-mcp-server"
+version = "0.1.0"
+description = "Standalone MIT MCP server for inspecting public Shopify storefront products, prices, discounts, stock, collections, and catalog stats."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Victor Berg" }]
+keywords = [
+  "mcp",
+  "mcp-server",
+  "model-context-protocol",
+  "shopify",
+  "ecommerce",
+  "storefront",
+  "price-monitoring",
+  "ai-agents",
+  "claude-desktop",
+  "cursor",
+  "python",
+  "dtc",
+]
+dependencies = [
+  "mcp>=2.0.0,<3",
+  "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.urls]
+Homepage = "https://vimplement-tools.pages.dev/shopify-inspector/"
+Repository = "https://github.com/bergvictor/shopify-storefront-mcp-server"
+Issues = "https://github.com/bergvictor/shopify-storefront-mcp-server/issues"
+
+[project.scripts]
+shopify-storefront-mcp = "shopify_storefront_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/shopify_storefront_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
