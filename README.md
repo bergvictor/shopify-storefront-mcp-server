@@ -1,5 +1,7 @@
 # shopify-storefront-mcp-server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bergvictor-shopify-storefront-mcp-server-1fe0a586/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bergvictor-shopify-storefront-mcp-server-1fe0a586)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.bergvictor%2Fshopify--storefront--mcp--server-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=shopify-storefront-mcp-server)
 [![CI](https://github.com/bergvictor/shopify-storefront-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/bergvictor/shopify-storefront-mcp-server/actions/workflows/ci.yml)
