@@ -105,6 +105,7 @@ python -m venv .venv
 
 ## Related
 
+- Automated multi-store price, discount & stockout alerts (2 stores free): [storewatch-app.pages.dev](https://storewatch-app.pages.dev/)
 - Live browser checker: [vimplement-tools.pages.dev/shopify-inspector](https://vimplement-tools.pages.dev/shopify-inspector/)
 - Hosted Apify API (delta monitoring, scheduling, webhooks, datasets): [apify.com/vimplement/shopify-store-product-catalog-monitor](https://apify.com/vimplement/shopify-store-product-catalog-monitor)
 - Done-for-you 48h setup ($299): [vimplement-tools.pages.dev/dfy-setup](https://vimplement-tools.pages.dev/dfy-setup/)
