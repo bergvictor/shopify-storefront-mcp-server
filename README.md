@@ -103,12 +103,14 @@ python -m venv .venv
 .venv/bin/pytest -v
 ```
 
-## Related
+## Related Tools & Guides
 
 - Automated multi-store price, discount & stockout alerts (2 stores free): [storewatch-app.pages.dev](https://storewatch-app.pages.dev/)
+- 1-click Shopify price & stock Chrome Extension companion: [storewatch-app.pages.dev/chrome-extension](https://storewatch-app.pages.dev/chrome-extension/)
 - Live browser checker: [vimplement-tools.pages.dev/shopify-inspector](https://vimplement-tools.pages.dev/shopify-inspector/)
+- Guide — Monitor competitor Shopify prices, discounts & stockouts in Python & n8n: [vimplement-tools.pages.dev/guides/shopify-competitor-price-stock-monitor-python-n8n](https://vimplement-tools.pages.dev/guides/shopify-competitor-price-stock-monitor-python-n8n/)
 - Hosted Apify API (delta monitoring, scheduling, webhooks, datasets): [apify.com/vimplement/shopify-store-product-catalog-monitor](https://apify.com/vimplement/shopify-store-product-catalog-monitor)
-- Done-for-you 48h setup ($299): [vimplement-tools.pages.dev/dfy-setup](https://vimplement-tools.pages.dev/dfy-setup/)
+- Done-for-you 48h async pipeline setup ($299 flat): [vimplement-tools.pages.dev/dfy-setup/?preset=shopify](https://vimplement-tools.pages.dev/dfy-setup/?preset=shopify)
 - Full 22-tool hosted MCP toolkit: [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
 
 ## License
