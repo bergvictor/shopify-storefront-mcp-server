@@ -19,6 +19,16 @@ All tools are strictly read-only and query standard public Shopify JSON endpoint
 
 `limit` is clamped to `1..100` (`page` `1..50`) and `sample_limit` is clamped to `1..250`. Note that Shopify's `/products/<handle>.json` endpoint often omits variant-level `available`, so `get_product_details` returns `null` for `available` and `in_stock` in that case. Requests use a 12-second timeout and perform a single polite retry on HTTP `429` honoring `Retry-After` (capped at 3 seconds).
 
+## Local `stdio` vs Hosted Price/Stock Monitoring & Bulk Scale
+
+Use this free MIT server for ad-hoc catalog checks inside Claude or Cursor. When you need daily multi-store schedules, saved price/discount/stockout diff history, bulk CSV/JSON datasets across thousands of SKUs, or Slack/Sheets/n8n alerts without managing `429` retries:
+
+| Option | Pricing | What You Get |
+| --- | --- | --- |
+| **StoreWatch (No-Code Monitor)** | Free for 2 stores | [Multi-currency Shopify price, discount & stockout diffs](https://storewatch-app.pages.dev/) + [1-click Chrome Extension](https://storewatch-app.pages.dev/chrome-extension/) |
+| **Hosted Apify Shopify Scraper** | `$1 / 1,000` products (`$5/mo` free credit, `$0` idle) | [Bulk multi-store CSV/JSON, `onSaleOnly`/`inStockOnly` pre-billing filters, schedules & n8n/MCP](https://apify.com/vimplement/shopify-store-product-catalog-monitor) |
+| **Done-For-You 48h Async Setup** | `$299` flat (`$0` retainer) | [Competitor price & stockout pipeline wired into Slack, Sheets, HubSpot, or n8n in 48h](https://vimplement-tools.pages.dev/dfy-setup/?preset=shopify) |
+
 ## Installation
 
 Run directly with `uvx`:
