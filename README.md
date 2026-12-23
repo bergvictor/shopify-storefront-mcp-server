@@ -25,9 +25,22 @@ Use this free MIT server for ad-hoc catalog checks inside Claude or Cursor. When
 
 | Option | Pricing | What You Get |
 | --- | --- | --- |
+| **Zero-Install Remote MCP & x402 (Base USDC)** | `$0` MCP preview · `$0.01/call` Base USDC (`eip155:8453`, zero API key) | Streamable HTTP MCP at [vimplement-tools.pages.dev/api/mcp](https://vimplement-tools.pages.dev/api/mcp) · Pay-per-call bulk JSON: [`/api/x402/shopify`](https://vimplement-tools.pages.dev/api/x402/shopify) (`$0.01`, up to 100 products) · [x402 Docs](https://vimplement-tools.pages.dev/x402/) · [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402) |
 | **StoreWatch (No-Code Monitor)** | Free for 2 stores | [Multi-currency Shopify price, discount & stockout diffs](https://storewatch-app.pages.dev/) + [1-click Chrome Extension](https://storewatch-app.pages.dev/chrome-extension/) |
 | **Hosted Apify Shopify Scraper** | `$1 / 1,000` products (`$5/mo` free credit, `$0` idle) | [Bulk multi-store CSV/JSON, `onSaleOnly`/`inStockOnly` pre-billing filters, schedules & n8n/MCP](https://apify.com/vimplement/shopify-store-product-catalog-monitor) |
 | **Done-For-You 48h Async Setup** | `$299` flat (`$0` retainer) | [Competitor price & stockout pipeline wired into Slack, Sheets, HubSpot, or n8n in 48h](https://vimplement-tools.pages.dev/dfy-setup/?preset=shopify) |
+
+### Zero-Install Remote MCP & x402 Base USDC Pay-Per-Call
+
+Skip local `uvx`/Python installs by connecting directly to the hosted Streamable HTTP MCP server (zero API key required):
+
+```bash
+claude mcp add --transport http vimplement-live https://vimplement-tools.pages.dev/api/mcp
+```
+
+Cursor / Claude Desktop `mcp.json`: `{"mcpServers": {"vimplement-live": {"url": "https://vimplement-tools.pages.dev/api/mcp"}}}`
+
+For direct pay-per-call bulk JSON on Base Mainnet USDC (`eip155:8453`, zero accounts or API keys): [`/api/x402/shopify`](https://vimplement-tools.pages.dev/api/x402/shopify) (`$0.01`, up to 100 products) — see [x402 Docs](https://vimplement-tools.pages.dev/x402/) and [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402).
 
 ## Installation
 
