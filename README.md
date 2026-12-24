@@ -25,14 +25,14 @@ Use this free MIT server for ad-hoc catalog checks inside Claude or Cursor. When
 
 | Option | Pricing | What You Get |
 | --- | --- | --- |
-| **Zero-Install Remote MCP & x402 (Base USDC)** | `$0` MCP preview · `$0.01/call` Base USDC (`eip155:8453`, zero API key) | Streamable HTTP MCP at [vimplement-tools.pages.dev/api/mcp](https://vimplement-tools.pages.dev/api/mcp) · Pay-per-call bulk JSON: [`/api/x402/shopify`](https://vimplement-tools.pages.dev/api/x402/shopify) (`$0.01`, up to 100 products) · [x402 Docs](https://vimplement-tools.pages.dev/x402/) · [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402) |
-| **StoreWatch (No-Code Monitor)** | Free for 2 stores | [Multi-currency Shopify price, discount & stockout diffs](https://storewatch-app.pages.dev/) + [1-click Chrome Extension](https://storewatch-app.pages.dev/chrome-extension/) |
-| **Hosted Apify Shopify Scraper** | `$1 / 1,000` products (`$5/mo` free credit, `$0` idle) | [Bulk multi-store CSV/JSON, `onSaleOnly`/`inStockOnly` pre-billing filters, schedules & n8n/MCP](https://apify.com/vimplement/shopify-store-product-catalog-monitor) |
-| **Done-For-You 48h Async Setup** | `$299` flat (`$0` retainer) | [Competitor price & stockout pipeline wired into Slack, Sheets, HubSpot, or n8n in 48h](https://vimplement-tools.pages.dev/dfy-setup/?preset=shopify) |
+| **Zero-Auth Instant Remote MCP & x402 (Base USDC)** | `$0` MCP preview · `$0.005–$0.01/call` Base USDC (`eip155:8453`, zero API key) | **15 live hosted tools** (Healthy on Glama & Official MCP Registry `v1.24.0`) at [vimplement-tools.pages.dev/api/mcp](https://vimplement-tools.pages.dev/api/mcp) ([Quickstart](https://vimplement-tools.pages.dev/mcp-server/)) · **15 x402 endpoints** (OpenAPI 3.0.3): [`/api/x402/shopify`](https://vimplement-tools.pages.dev/api/x402/shopify) (`$0.01`, up to 100 products) · [x402 Docs](https://vimplement-tools.pages.dev/x402/) · [OpenAPI 3.0.3](https://vimplement-tools.pages.dev/api/x402/openapi.json) · [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402) |
+| **StoreWatch (Live No-Code Monitor)** | Free for 2 stores | [Live StoreWatch: multi-currency Shopify price, discount & stockout diffs](https://storewatch-app.pages.dev) + [1-click Chrome Extension](https://storewatch-app.pages.dev/chrome-extension/) |
+| **Hosted Apify Shopify Scraper** | `$1 / 1,000` products (Gold `$0.60/1k` · `$0.00005` start · `$5/mo` free credit, `$0` idle) | [Bulk multi-store CSV/JSON, `onSaleOnly`/`inStockOnly` pre-billing filters, schedules & n8n/MCP](https://apify.com/vimplement/shopify-store-product-catalog-monitor) |
+| **Done-For-You 48-Hour Automation Packages** | `$499–$1,499` fixed (`$299` single-pipeline starter, `$0` retainer) | [Done-For-You 48-Hour n8n / Slack / CRM Automation Packages](https://vimplement-tools.pages.dev/automation-packages/) · [Shopify quick setup (`$299`) into Slack, Sheets, HubSpot, or n8n](https://vimplement-tools.pages.dev/dfy-setup/?preset=shopify) |
 
-### Zero-Install Remote MCP & x402 Base USDC Pay-Per-Call
+### Zero-Auth Instant Remote MCP (`15` Live Tools) & x402 Base USDC Pay-Per-Call
 
-Skip local `uvx`/Python installs by connecting directly to the hosted Streamable HTTP MCP server (zero API key required):
+Skip local `uvx`/Python installs by connecting directly to our hosted **15-tool Streamable HTTP Remote MCP** (Healthy on Glama & Official MCP Registry `v1.24.0`, zero API key required — see [MCP Server Quickstart](https://vimplement-tools.pages.dev/mcp-server/)):
 
 ```bash
 claude mcp add --transport http vimplement-live https://vimplement-tools.pages.dev/api/mcp
@@ -40,7 +40,7 @@ claude mcp add --transport http vimplement-live https://vimplement-tools.pages.d
 
 Cursor / Claude Desktop `mcp.json`: `{"mcpServers": {"vimplement-live": {"url": "https://vimplement-tools.pages.dev/api/mcp"}}}`
 
-For direct pay-per-call bulk JSON on Base Mainnet USDC (`eip155:8453`, zero accounts or API keys): [`/api/x402/shopify`](https://vimplement-tools.pages.dev/api/x402/shopify) (`$0.01`, up to 100 products) — see [x402 Docs](https://vimplement-tools.pages.dev/x402/) and [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402).
+For direct pay-per-call bulk JSON on Base Mainnet USDC (`eip155:8453`, **15 endpoints**, `$0.005–$0.01/call`, zero accounts or API keys): [`/api/x402/shopify`](https://vimplement-tools.pages.dev/api/x402/shopify) (`$0.01`, up to 100 products) — see [x402 Docs](https://vimplement-tools.pages.dev/x402/), [OpenAPI 3.0.3 Spec](https://vimplement-tools.pages.dev/api/x402/openapi.json), and [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402). For turnkey automated multi-store price & stockout monitoring without code, use live [StoreWatch](https://storewatch-app.pages.dev).
 
 ## Installation
 
@@ -133,8 +133,8 @@ python -m venv .venv
 - Live browser checker: [vimplement-tools.pages.dev/shopify-inspector](https://vimplement-tools.pages.dev/shopify-inspector/)
 - Guide — Monitor competitor Shopify prices, discounts & stockouts in Python & n8n: [vimplement-tools.pages.dev/guides/shopify-competitor-price-stock-monitor-python-n8n](https://vimplement-tools.pages.dev/guides/shopify-competitor-price-stock-monitor-python-n8n/)
 - Hosted Apify API (delta monitoring, scheduling, webhooks, datasets): [apify.com/vimplement/shopify-store-product-catalog-monitor](https://apify.com/vimplement/shopify-store-product-catalog-monitor)
-- Done-for-you 48h async pipeline setup ($299 flat): [vimplement-tools.pages.dev/dfy-setup/?preset=shopify](https://vimplement-tools.pages.dev/dfy-setup/?preset=shopify)
-- Full 22-tool hosted MCP toolkit: [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
+- Done-For-You 48-Hour n8n / Slack / CRM Automation Packages (`$499–$1,499`): [vimplement-tools.pages.dev/automation-packages](https://vimplement-tools.pages.dev/automation-packages/) · [Shopify single-pipeline setup (`$299`)](https://vimplement-tools.pages.dev/dfy-setup/?preset=shopify)
+- Zero-Auth 15-tool Remote MCP Quickstart & 22-tool hosted MCP toolkit (`v1.24.0` on Official MCP Registry & Glama): [vimplement-tools.pages.dev/mcp-server](https://vimplement-tools.pages.dev/mcp-server/) · [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
 
 ## License
 
