@@ -8,6 +8,18 @@ Standalone, MIT-licensed Model Context Protocol (MCP) server for inspecting publ
 
 All tools are strictly read-only and query standard public Shopify JSON endpoints (`/products.json`, `/products/<handle>.json`, `/collections.json`, and `/meta.json`).
 
+## Instant Hosted Cloud Access (Zero Local Setup)
+
+Skip local `uvx`/Python setup — inspect Shopify catalogs directly over hosted MCP, pay per call in Base USDC with no API key, or run bulk scheduled store monitors with Card/PayPal:
+
+| Access Mode | Pricing & Billing | Direct Live Endpoints |
+| --- | --- | --- |
+| **Free Preview Remote MCP** | **`$0`** (zero auth, zero install) | [`vimplement-tools.pages.dev/api/mcp`](https://vimplement-tools.pages.dev/api/mcp) — `15` zero-auth tools + `x402_bulk_data_query` |
+| **Pure Pay-Per-Call x402 MCP / REST** | **`$0.005–$0.01 / call`** (Base USDC, no API key) | [`vimplement-tools.pages.dev/api/x402/mcp`](https://vimplement-tools.pages.dev/api/x402/mcp) · [`vimplement-tools.pages.dev/x402/`](https://vimplement-tools.pages.dev/x402/) (25 PaidByBots-verified Base USDC endpoints incl. [`/api/x402/shopify`](https://vimplement-tools.pages.dev/api/x402/shopify)) |
+| **Managed Bulk API on Apify Store** | **`$1 / 1k`** (`$1–$4/1k` suite, Card/PayPal live) | [Shopify Store Product, Price & Stock Scraper](https://apify.com/vimplement/shopify-store-product-catalog-monitor) (Gold `$0.60/1k`, schedules, CSV/JSON & `onSaleOnly` filter) |
+
+**No-Code Live Shopify Competitor Monitor:** Track multi-currency price drops, discounts & stockouts automatically (2 stores free) with **[StoreWatch](https://storewatch-app.pages.dev)**.
+
 ## Tools
 
 | Tool | Parameters | Defaults | Purpose |
